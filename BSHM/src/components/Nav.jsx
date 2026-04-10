@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import logo from "../assets/logo.png";
 
 const Nav = () => {
   const [open, setOpen] = useState(false);
@@ -9,34 +10,79 @@ const Nav = () => {
       <div className="max-w-7xl mx-auto px-4 h-full flex items-center justify-between">
 
         {/* Logo */}
-        <h1 className="text-blue-900 text-xl md:text-2xl font-bold">
-          BSHM
+        <h1 className="text-blue-900 text-xl md:text-2xl font-bold cursor-pointer">
+          <img src={logo} alt="" srcset="" />
         </h1>
 
-        {/* Desktop Menu */}
+        {/* 🔥 Desktop Menu */}
         <ul className="hidden md:flex items-center gap-8 text-blue-900 font-medium">
-          <li className="hover:text-blue-600 transition cursor-pointer">Home</li>
-          <li className="hover:text-blue-600 transition cursor-pointer">Courses</li>
-          <li className="hover:text-blue-600 transition cursor-pointer">About</li>
-          <li className="hover:text-blue-600 transition cursor-pointer">Contact</li>
+          <li>
+            <a href="#home" className="hover:text-blue-600 transition">
+              Home
+            </a>
+          </li>
+          <li>
+            <a href="#courses" className="hover:text-blue-600 transition">
+              Courses
+            </a>
+          </li>
+          <li>
+            <a href="#about" className="hover:text-blue-600 transition">
+              About
+            </a>
+          </li>
+          <li>
+            <a href="#placement" className="hover:text-blue-600 transition">
+              Placement
+            </a>
+          </li>
+          <li>
+            <a href="#faq" className="hover:text-blue-600 transition">
+              FAQ
+            </a>
+          </li>
+          <li>
+            <a href="#contact" className="hover:text-blue-600 transition">
+              Contact
+            </a>
+          </li>
         </ul>
 
-        {/* Mobile Icon */}
+        {/* 🔥 Mobile Icon */}
         <div
           className="md:hidden text-blue-900 text-2xl cursor-pointer"
           onClick={() => setOpen(!open)}
         >
-          ☰
+          {open ? "✖" : "☰"}
         </div>
       </div>
 
-      {/* Mobile Menu */}
+      {/* 🔥 Mobile Menu */}
       {open && (
         <div className="md:hidden bg-white px-6 py-4 space-y-4 text-blue-900 border-t">
-          <p className="hover:text-blue-600 cursor-pointer">Home</p>
-          <p className="hover:text-blue-600 cursor-pointer">Courses</p>
-          <p className="hover:text-blue-600 cursor-pointer">About</p>
-          <p className="hover:text-blue-600 cursor-pointer">Contact</p>
+
+          <a href="#home" onClick={() => setOpen(false)} className="block hover:text-blue-600">
+            Home
+          </a>
+
+          <a href="#courses" onClick={() => setOpen(false)} className="block hover:text-blue-600">
+            Courses
+          </a>
+
+          <a href="#about" onClick={() => setOpen(false)} className="block hover:text-blue-600">
+            About
+          </a>
+
+          <a href="#placement" onClick={() => setOpen(false)} className="block hover:text-blue-600">
+            Placement
+          </a>
+
+          <a href="#faq" onClick={() => setOpen(false)} className="block hover:text-blue-600">
+            FAQ
+          </a>
+
+          
+
         </div>
       )}
     </nav>

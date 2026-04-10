@@ -1,6 +1,7 @@
 import React from 'react'
 import Index from './pages/Index'
 import Navbar from './components/Nav'
+import Footer from './components/Footer'
 
 const App = () => {
   return (
@@ -11,6 +12,8 @@ const App = () => {
       <div className="pt-16 md:pt-20">
         <Index />
       </div>
+
+      <Footer />
     </>
   )
 }

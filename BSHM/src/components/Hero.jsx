@@ -12,9 +12,10 @@ const images = [
 const Hero = () => {
   return (
     <div className="relative w-full min-h-screen overflow-hidden">
-      {/*  BIG Background Image */}
+
+      {/* 🔥 Background Image */}
       <img
-        src="https://images.unsplash.com/photo-1607237138185-eedd9c632b0b" // college type image
+        src="https://images.unsplash.com/photo-1607237138185-eedd9c632b0b"
         alt="college"
         className="absolute w-full h-full object-cover"
       />
@@ -24,27 +25,20 @@ const Hero = () => {
 
       {/* Content */}
       <div className="relative z-10 flex flex-col items-center justify-center min-h-screen py-3 px-4 text-center">
-        {/* BIG COLLAGE */}
+
+        {/* 🔥 Image Grid */}
         <div className="grid grid-cols-3 gap-3 md:gap-4 mb-8 max-w-5xl">
           {images.map((img, index) => (
             <img
               key={index}
               src={img}
-              alt=""
-              className="
-                rounded-2xl 
-                h-28 sm:h-32 md:h-40 lg:h-48 
-                w-full 
-                object-cover 
-                shadow-lg 
-                hover:scale-105 
-                transition duration-300
-              "
+              alt="grid"
+              className="rounded-2xl h-28 sm:h-32 md:h-40 lg:h-48 w-full object-cover shadow-lg hover:scale-105 transition duration-300"
             />
           ))}
         </div>
 
-        {/* HEADING */}
+        {/* 🔥 Heading */}
         <h1 className="text-white text-2xl sm:text-3xl md:text-5xl font-bold mb-3 leading-tight">
           BSHM Admissions Open 2026–27
         </h1>
@@ -54,10 +48,16 @@ const Hero = () => {
           Limited Scholarship Seats Available – Apply Now Before Seats Fill!
         </p>
 
-        {/* 🔥 BUTTON */}
-        <button className="bg-red-500 hover:bg-red-600 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold text-sm sm:text-base shadow-lg transition animate-zoom">
+        {/* 🔥 WhatsApp Button */}
+        <a
+          href="https://wa.me/917908880693?text=Hi%2C%20I%20want%20to%20know%20about%20BSHM%20admission"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="bg-red-500 hover:bg-red-600 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold text-sm sm:text-base shadow-lg transition animate-zoom inline-block"
+        >
           Admission & Scholarship Enquiry
-        </button>
+        </a>
+
       </div>
     </div>
   );
